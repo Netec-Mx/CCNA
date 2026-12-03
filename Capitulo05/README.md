@@ -112,6 +112,8 @@ ls -l ~/CCNA/Batch01/P9_Troubleshooting_Inicial.pkt
 4. Identifique el enlace entre routers y los enlaces de acceso hacia cada LAN.
 5. Anote las interfaces de router conectadas a cada switch y al router remoto.
 
+<img width="955" height="538" alt="Pract 9 Img 1" src="https://github.com/user-attachments/assets/bfa5488e-39bc-42ca-ba3e-3116778c3573" />
+
 Use una tabla como referencia en su bitácora:
 
 | Elemento | LAN o enlace | Dirección esperada según etiquetas | Estado inicial observado |
