@@ -51,12 +51,8 @@ Esta ruta de aprendizaje está dirigida a personas que se preparan para Cisco Ce
 
 ### Topología lógica
 
-```text
-PC-A --- S1 --- R1 -------- R2 -------- R3 --- S3 --- PC-C
-                 \                      /
-                  \------ enlace -------/
-                       alternativo
-```
+<img width="891" height="577" alt="Pra 10 Topologia" src="https://github.com/user-attachments/assets/0f4530fc-a511-45b3-b285-4fe2ddfe8dad" />
+
 
 - El camino **primario** entre R1 y R3 utiliza R2.
 - El enlace directo R1–R3 se reserva como camino alternativo.
@@ -429,8 +425,8 @@ ipv6 route 2001:DB8:10:2::/64 2001:DB8:12::2
 ```
 
 ```ios
-ip route 192.168.10.64 255.255.255.192 gigabitEthernet0/2 10.0.13.2 5
-ipv6 route 2001:DB8:10:2::/64 gigabitEthernet0/2 2001:DB8:13::2 5
+ip route 192.168.10.64 255.255.255.192  10.0.13.2 5
+ipv6 route 2001:DB8:10:2::/64  2001:DB8:13::2 5
 ```
 
 ```ios
@@ -919,6 +915,9 @@ Esta ruta de aprendizaje prepara competencias alineadas con Cisco Certified Netw
 > **Nota sobre versiones:** Packet Tracer está bloqueado en la versión 8.2.2 de 64 bits para esta tanda. La versión exacta de Cisco IOS emulada depende del modelo de router disponible en Packet Tracer; compruébela con `show version` y regístrela si el instructor lo solicita. No abra ni guarde el archivo con otra versión sin autorización.
 
 ### Topología reutilizada
+
+<img width="891" height="577" alt="Pra 10 Topologia" src="https://github.com/user-attachments/assets/2be1b58b-4094-4b1d-8adc-e6cae4c7d20a" />
+
 
 | Enlace | Direccionamiento IPv4 |
 |---|---|
