@@ -92,6 +92,8 @@ Esta ruta de aprendizaje prepara al participante para instalar, operar, configur
 
 Existe una copia independiente del archivo de la práctica 12.
 
+<img width="877" height="594" alt="Practica 13 Img 1 topo _pas1" src="https://github.com/user-attachments/assets/4901d137-fcb1-40cf-87ad-59c346f43853" />
+
 **Verificación**
 
 La barra de título muestra `08-00-01_hardening.pkt`.
@@ -231,6 +233,7 @@ service password-encryption
 security passwords min-length 12
 end
 ```
+NOTA: el comando security passwords min-length 12 pudiera no ser soportado en S1, esta debido a las limitantes del packet tracert 
 
 **Resultado esperado**
 
@@ -356,7 +359,8 @@ Cierre una ventana CLI y vuelva a abrirla. Debe visualizar el mensaje de adverte
 ```cisco
 configure terminal
 ip domain-name ccna-lab.local
-crypto key generate rsa modulus 2048
+crypto key generate rsa
+How many bits in the modulus [512]: : 2048
 ip ssh version 2
 end
 ```
@@ -435,7 +439,8 @@ La configuración debe contener, como mínimo:
 ```cisco
 configure terminal
 ip domain-name ccna-lab.local
-crypto key generate rsa modulus 2048
+crypto key generate rsa
+How many bits in the modulus [512]: : 2048
 ip ssh version 2
 line vty 0 15
  login local
@@ -473,7 +478,6 @@ show running-config | section line vty
 ```cisco
 configure terminal
 login block-for 120 attempts 3 within 60
-login delay 2
 login on-failure log
 login on-success log
 end
@@ -498,11 +502,12 @@ show login
 **Objetivo:** Reducir la superficie de ataque desactivando servicios de administración o descubrimiento no utilizados.
 
 **Instrucciones**
-
+NOTA: 
 1. En R1-CORE, deshabilite el servidor HTTP, Finger y los servidores TCP/UDP pequeños.
 2. Repita en R3-REMOTO.
 3. En S1-ACCESO, deshabilite el servidor HTTP si el comando está disponible.
 4. No deshabilite SSH, ya que es el servicio administrativo requerido.
+NOTA: Ninguno de los comandos  en este paso es soportado por Packet Tracet, sin embargo analícelos solo de forma ilustrativa 
 
 ```cisco
 configure terminal
