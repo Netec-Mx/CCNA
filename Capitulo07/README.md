@@ -87,6 +87,8 @@ Fuentes oficiales de referencia:
 
 **Verificación:** Revise el nombre del archivo activo en la barra de título de Packet Tracer.
 
+<img width="1113" height="681" alt="Img 1 topo _pas1" src="https://github.com/user-attachments/assets/7aee4810-bbcf-4852-a55b-fa2daa0d7f39" />
+
 ---
 
 ### Paso 2: Confirmar el estado de OSPF antes del filtrado
@@ -211,6 +213,8 @@ ping 192.168.10.10
 **Resultado esperado:** `Server-WEB` está conectado al switch S3, dentro de la misma LAN-B que PC-C.
 
 **Verificación:** El enlace entre S3 y `Server-WEB` debe mostrarse activo. No agregue routers, redes de tránsito ni procesos OSPF nuevos.
+
+<img width="953" height="634" alt="Img 2 topo _pas 6" src="https://github.com/user-attachments/assets/82fd3d5f-a63e-4b1c-a132-bcb40be25d54" />
 
 ---
 
@@ -609,7 +613,7 @@ show ip route ospf
 
 ---
 
-### Paso 19: Revisar el orden de ACE y los contadores finales
+### Paso 19: Revisar el orden de ACL y los contadores finales
 
 **Objetivo:** Interpretar el procesamiento de primera coincidencia y reunir evidencia de funcionamiento.
 
